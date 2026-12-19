@@ -3,3 +3,4 @@
 /build/
 drafts/
 *.zip
+*.dSYM/
