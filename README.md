@@ -68,7 +68,7 @@ Options: `--raw` (mode B), `--ja` / `--en` (force UI language; otherwise follows
 
 ## Notes
 
-- Made with [Claude Code](https://claude.com/claude-code) (AI-assisted), then tuned by hand-testing on a real trackpad.
+- Tuned by hand-testing on a real trackpad.
 - Mode B relies on an undocumented struct layout (offsets for finger id, position and contact value). It was written for current macOS on a MacBook trackpad and may need changes elsewhere.
 
 ## License
